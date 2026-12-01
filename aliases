@@ -20,12 +20,12 @@ alias jc="xclip -selection clipboard -o | bash | jless" # Run command (i.e curl)
 alias cx="commit_push"
 alias i="launch_project_ide"
 
-alias l="eza --icons"
-alias lc="eza --icons -1"
-alias ll="eza --icons -l"
-alias la="eza --icons -l -a"
-alias lt="eza --icons -T --level=2"
-alias ltl="eza --icons -T --level"
+alias l="eza --icons auto"
+alias lc="eza --icons auto -1"
+alias ll="eza --icons auto -l"
+alias la="eza --icons auto -l -a"
+alias lt="eza --icons auto -T --level=2"
+alias ltl="eza --icons auto -T --level"
 alias t="tree -l -L 2"
 alias tl="tree -l -L"
 

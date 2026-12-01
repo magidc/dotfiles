@@ -14,5 +14,6 @@
   dark = true      # or light = true, or omit for auto-detection
   side-by-side = true
   line-numbers = true
-[merge]
-  conflictStyle = zdiff3
+#[merge]
+#  conflictStyle = zdiff3
+
